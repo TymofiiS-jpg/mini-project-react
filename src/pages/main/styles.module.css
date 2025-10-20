@@ -1,0 +1,39 @@
+.headerContent {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  background-color: #cde7ff;
+  padding: 131px;
+
+  p {
+    font-weight: 700;
+    font-size: 64px;
+    max-width: 628px;
+    width: 100%;
+  }
+
+  button {
+    background-color: rgba(39, 64, 89, 1);
+    color: rgba(255, 255, 255, 1);
+    max-width: 213px;
+    width: 100%;
+    display: flex;
+    align-items: center;
+    height: 105px;
+    justify-content: center;
+  }
+}
+.inputsSearch {
+  align-items: center;
+  margin-top: 15px;
+  display: flex;
+
+  input {
+    border: none;
+  }
+  img {
+    padding-right: 10px;
+
+    align-items: center;
+  }
+}
